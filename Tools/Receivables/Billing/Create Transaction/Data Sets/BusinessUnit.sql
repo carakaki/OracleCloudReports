@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------------------------------------------
+-- Oracle Cloud Applications BI Publisher Report
+-- Description: BI Publisher reports with Setup and Maintenance data for Support and Documentation purposes. 
+-- Version: 26D
+-------------------------------------------------------------------------------------------------------------
+-- Updated by: https://github.com/carakaki - https://www.linkedin.com/in/cristian-arakaki/
+-- Last update: 2026-12-05
+-------------------------------------------------------------------------------------------------------------
+-- Task: Receivables > Billing > Create Transaction
+-- Report: Create Transaction
+-- Data Model: Create Transaction DM
+-- Data Set: BusinessUnit
+------------------------------------------------------------------------------------------------------------------------------------
+select org.name business_unit
+  from hr_all_organization_units_f_vl org
+ where org.organization_id = :pbusinessunit
