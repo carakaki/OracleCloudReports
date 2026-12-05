@@ -2,19 +2,16 @@
 Oracle Cloud Applications setup BI Publisher Reports
 Description: BI Publisher reports with Setup and Maintenance data for support and documentation purposes. 
 ------------------------------------------------------------------------------------------------------------------------
-Setup: Financials > Functional Area: Transaction Tax > Task: Manage Taxes
-Author: https://www.linkedin.com/in/cristian-arakaki/
-Date: 2026-11-13
+Task: Receivables > Billing > Task: Create Transaction
+Author: https://github.com/carakaki
+Date: 2026-12-05
 Version: 26D
 ------------------------------------------------------------------------------------------------------------------------
 -- Report: Manage Tax Regimes
 -- Data Model: Manage Tax Regimes DM
 -- Data Set: ZX_REGIMES_B
-------------------------------------------------------------------------------------------------------------------------
-------------------------------------------------------------------------------------------------------------------------
--- Report: Manage Tax Regimes
--- Data Model: Manage Tax Regimes DM
 -- List of Values: lovTax
 -- Cristian A. Arakaki - 2026-10-19 - Manage Taxes
 ------------------------------------------------------------------------------------------------------------------------
-https://github.com/carakaki
+
+https://www.linkedin.com/in/cristian-arakaki/
