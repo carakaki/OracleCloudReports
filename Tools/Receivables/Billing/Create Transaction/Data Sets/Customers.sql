@@ -23,6 +23,7 @@ select distinct hp.party_number,
                 hca.account_number,
                 hca.account_name,
                 hcsu.site_use_code,
+                hcsu.location,
                 hcsu.start_date site_use_start_date,
                 hcsu.end_date site_use_end_date,
                 (
@@ -126,7 +127,6 @@ select distinct hp.party_number,
                 contactos.contact_document_number,
                 contactos.email_address,
                 hps.party_site_number site_number,
-                hcsu.location site_use_number,
                 */
 -------------------------------------------------------------------------------------
 -- CAA FROM principal
